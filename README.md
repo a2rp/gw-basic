@@ -1,79 +1,81 @@
 ﻿# GW-BASIC Notes
 
-A beginner-friendly, hands-on course for learning GW-BASIC programming. The 40 chapters move from the interpreter and first commands to arrays, files, graphics, sound, debugging, and complete projects.
+![gw basic notes overview](screenshot.png)
 
-Each chapter explains concepts in plain language and includes runnable examples, practice exercises, challenges, and answers. The course is designed for learning and experimentation; GW-BASIC is a historical language, so use a compatible emulator or environment and keep your work backed up.
+A beginner-friendly, hands-on course for learning GW-BASIC programming. The 40 lessons move from the interpreter and first commands to arrays, files, graphics, sound, debugging, and complete projects.
+
+Each lesson explains concepts in plain language and includes runnable examples, practice exercises, challenges, and answers. The course is designed for learning and experimentation; GW-BASIC is a historical language, so use a compatible emulator or environment and keep your work backed up.
 
 ## Who this course is for
 
-These notes are for curious beginners, retro-computing learners, and programmers who want to understand classic BASIC. No programming background is required. Basic keyboard and file-management skills are useful. You can study the chapters in order; later projects reuse earlier ideas.
+These notes are for curious beginners, retro-computing learners, and programmers who want to understand classic BASIC. No programming background is required. Basic keyboard and file-management skills are useful. You can study the lessons in order; later projects reuse earlier ideas.
 
 ## How to study
 
-1. Read the chapter explanation before typing the program.
+1. Read the lesson explanation before typing the program.
 2. Enter each example yourself instead of only copying it. Run it and compare the result with the explanation.
 3. Change one value or condition at a time and observe what changes.
 4. Attempt the exercises before looking at their answers.
-5. Save versions of larger programs before making risky changes. File examples may create, overwrite, or append files, as explained in the relevant chapter.
+5. Save versions of larger programs before making risky changes. File examples may create, overwrite, or append files, as explained in the relevant lesson.
 6. Emulator behavior can differ from original hardware. Check the compatibility notes when a command behaves differently.
 
 ## Course contents
 
 ### Foundations
 
-1. [Understand GW-BASIC and its history](notes/001-understand-gw-basic-and-its-history.md)
-2. [Choose a safe learning environment](notes/002-choose-a-safe-learning-environment.md)
-3. [Start the interpreter and save programs](notes/003-start-the-interpreter-and-save-programs.md)
-4. [Interactive mode and program mode](notes/004-interactive-mode-and-program-mode.md)
-5. [Program lines, numbers, and comments](notes/005-program-lines-numbers-and-comments.md)
-6. [Display output with PRINT](notes/006-display-output-with-print.md)
-7. [Read user input](notes/007-read-user-input.md)
-8. [Numbers, literals, and constants](notes/008-numbers-literals-and-constants.md)
-9. [Variables, types, and naming](notes/009-variables-types-and-naming.md)
-10. [Assign values and swap variables](notes/010-assign-values-and-swap-variables.md)
-11. [Arithmetic, relational, and logical operators](notes/011-arithmetic-relational-and-logical-operators.md)
-12. [Expressions and operator precedence](notes/012-expressions-and-operator-precedence.md)
+1. [Understand GW-BASIC and its history](lessons/001-understand-gw-basic-and-its-history.md)
+2. [Choose a safe learning environment](lessons/002-choose-a-safe-learning-environment.md)
+3. [Start the interpreter and save programs](lessons/003-start-the-interpreter-and-save-programs.md)
+4. [Interactive mode and program mode](lessons/004-interactive-mode-and-program-mode.md)
+5. [Program lines, numbers, and comments](lessons/005-program-lines-numbers-and-comments.md)
+6. [Display output with PRINT](lessons/006-display-output-with-print.md)
+7. [Read user input](lessons/007-read-user-input.md)
+8. [Numbers, literals, and constants](lessons/008-numbers-literals-and-constants.md)
+9. [Variables, types, and naming](lessons/009-variables-types-and-naming.md)
+10. [Assign values and swap variables](lessons/010-assign-values-and-swap-variables.md)
+11. [Arithmetic, relational, and logical operators](lessons/011-arithmetic-relational-and-logical-operators.md)
+12. [Expressions and operator precedence](lessons/012-expressions-and-operator-precedence.md)
 
 ### Program flow and data
 
-13. [Make decisions with IF, THEN, and ELSE](notes/013-make-decisions-with-if-then-else.md)
-14. [Repeat work with FOR and NEXT](notes/014-repeat-work-with-for-next.md)
-15. [WHILE, WEND, and loop design](notes/015-while-wend-loops-and-loop-design.md)
-16. [Branching with GOTO and ON GOTO](notes/016-branching-with-goto-and-on-goto.md)
-17. [Arrays and dimensioning](notes/017-arrays-and-dimensioning.md)
-18. [String data and string functions](notes/018-string-data-and-string-functions.md)
-19. [Numeric functions and random numbers](notes/019-numeric-functions-and-random-numbers.md)
-20. [Define functions with DEF FN](notes/020-define-functions-with-def-fn.md)
-21. [Store and read data with DATA, READ, and RESTORE](notes/021-store-and-read-data-with-data-read-restore.md)
-22. [Reuse code with GOSUB and RETURN](notes/022-reuse-code-with-gosub-and-return.md)
-23. [Detect and handle errors](notes/023-detect-and-handle-errors.md)
+13. [Make decisions with IF, THEN, and ELSE](lessons/013-make-decisions-with-if-then-else.md)
+14. [Repeat work with FOR and NEXT](lessons/014-repeat-work-with-for-next.md)
+15. [WHILE, WEND, and loop design](lessons/015-while-wend-loops-and-loop-design.md)
+16. [Branching with GOTO and ON GOTO](lessons/016-branching-with-goto-and-on-goto.md)
+17. [Arrays and dimensioning](lessons/017-arrays-and-dimensioning.md)
+18. [String data and string functions](lessons/018-string-data-and-string-functions.md)
+19. [Numeric functions and random numbers](lessons/019-numeric-functions-and-random-numbers.md)
+20. [Define functions with DEF FN](lessons/020-define-functions-with-def-fn.md)
+21. [Store and read data with DATA, READ, and RESTORE](lessons/021-store-and-read-data-with-data-read-restore.md)
+22. [Reuse code with GOSUB and RETURN](lessons/022-reuse-code-with-gosub-and-return.md)
+23. [Detect and handle errors](lessons/023-detect-and-handle-errors.md)
 
 ### Files, devices, and graphics
 
-24. [Sequential files and text data](notes/024-sequential-files-and-text-data.md)
-25. [Random-access files and records](notes/025-random-access-files-and-records.md)
-26. [Printer, serial, and device input/output](notes/026-printer-serial-and-device-input-output.md)
-27. [Graphics modes, colors, and coordinates](notes/027-graphics-modes-colors-and-coordinates.md)
-28. [Draw shapes and scenes](notes/028-draw-shapes-and-scenes.md)
-29. [Animate graphics and build simple games](notes/029-animate-graphics-and-build-simple-games.md)
-30. [Sound, music, and keyboard input](notes/030-sound-music-and-keyboard-input.md)
+24. [Sequential files and text data](lessons/024-sequential-files-and-text-data.md)
+25. [Random-access files and records](lessons/025-random-access-files-and-records.md)
+26. [Printer, serial, and device input/output](lessons/026-printer-serial-and-device-input-output.md)
+27. [Graphics modes, colors, and coordinates](lessons/027-graphics-modes-colors-and-coordinates.md)
+28. [Draw shapes and scenes](lessons/028-draw-shapes-and-scenes.md)
+29. [Animate graphics and build simple games](lessons/029-animate-graphics-and-build-simple-games.md)
+30. [Sound, music, and keyboard input](lessons/030-sound-music-and-keyboard-input.md)
 
 ### Maintenance and projects
 
-31. [System commands, memory, and machine limits](notes/031-system-commands-memory-and-machine-limits.md)
-32. [Split programs and manage shared data](notes/032-split-programs-and-manage-shared-data.md)
-33. [Edit, LIST, RENUM, and debug programs](notes/033-edit-list-renumber-and-debug-programs.md)
-34. [Reliability, performance, and numeric accuracy](notes/034-reliability-performance-and-numeric-accuracy.md)
-35. [Portability, version differences, and safe practice](notes/035-portability-version-differences-and-safe-practice.md)
-36. [Project: build a menu-driven calculator](notes/036-project-build-a-menu-driven-calculator.md)
-37. [Project: create a text adventure](notes/037-project-create-a-text-adventure.md)
-38. [Project: create a file-based record manager](notes/038-project-create-a-file-based-record-manager.md)
-39. [Project: build a graphics game](notes/039-project-build-a-graphics-game.md)
-40. [Capstone: plan, test, and document a complete program](notes/040-capstone-plan-test-and-document-a-complete-program.md)
+31. [System commands, memory, and machine limits](lessons/031-system-commands-memory-and-machine-limits.md)
+32. [Split programs and manage shared data](lessons/032-split-programs-and-manage-shared-data.md)
+33. [Edit, LIST, RENUM, and debug programs](lessons/033-edit-list-renumber-and-debug-programs.md)
+34. [Reliability, performance, and numeric accuracy](lessons/034-reliability-performance-and-numeric-accuracy.md)
+35. [Portability, version differences, and safe practice](lessons/035-portability-version-differences-and-safe-practice.md)
+36. [Project: build a menu-driven calculator](lessons/036-project-build-a-menu-driven-calculator.md)
+37. [Project: create a text adventure](lessons/037-project-create-a-text-adventure.md)
+38. [Project: create a file-based record manager](lessons/038-project-create-a-file-based-record-manager.md)
+39. [Project: build a graphics game](lessons/039-project-build-a-graphics-game.md)
+40. [Capstone: plan, test, and document a complete program](lessons/040-capstone-plan-test-and-document-a-complete-program.md)
 
 ## Requirements and compatibility
 
-The examples target GW-BASIC syntax. You need a GW-BASIC-compatible interpreter or emulator to run them. The original environment depended on DOS-era hardware and devices; graphics, sound, printer, serial-port, and file commands may behave differently in modern emulators. Chapters call out relevant limitations and safer alternatives where practical. Do not run unfamiliar file or system commands on important data; experiment in a dedicated folder with backups.
+The examples target GW-BASIC syntax. You need a GW-BASIC-compatible interpreter or emulator to run them. The original environment depended on DOS-era hardware and devices; graphics, sound, printer, serial-port, and file commands may behave differently in modern emulators. Lessons call out relevant limitations and safer alternatives where practical. Do not run unfamiliar file or system commands on important data; experiment in a dedicated folder with backups.
 
 ## Reference
 
